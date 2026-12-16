@@ -10,16 +10,26 @@ body {
 
 .main {
     background-color: #515151;
-    width: 930px;
+    width: 1000px;
     margin: auto;
-    margin-top: 20px;
+    margin-top: 80px;
+    margin-bottom: 80px;
     padding: 10px;
+    border-radius: 10px;
+}
+
+.banner img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+   object-position: 0px -200px;
 }
 
 .nav {
     margin: auto;
     background-color: #515151;
-    width: 830px;
+    width: auto;
     height: auto;
 }
 
@@ -33,6 +43,7 @@ body {
     justify-content: space-between;
     padding: 0px;
     height: 36px;
+    background-color: #dfdddd;
 }
 
 .nav ul li {
@@ -51,7 +62,7 @@ body {
     justify-content: center;
     align-items: center;
     text-decoration: none;
-    color: white;
+    color: rgb(0, 0, 0);
     width: 100%;
     height: 100%;
 }
@@ -79,8 +90,22 @@ body {
 
 }
 
+.article_two #gif {
+    width: auto;
+}
+
 .article_two img {
     width: 100px;
+}
+
+.intro {
+    border: 2px dotted rgb(52, 52, 52);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.intro h1 {
+    margin: 10px 0px;
 }
 
 .footer {
@@ -92,9 +117,11 @@ body {
 
 .log_box {
     width: auto;
-    margin: 10px;
+    background-color: #2f2a2a;
+    margin: 0px 10px 10px 10px;
     height: 300px;
-    border: 2px solid gray;
+    border: 3px solid gray;
     border-radius: 10px;
     overflow-y: scroll;
+    color: white;
 }
