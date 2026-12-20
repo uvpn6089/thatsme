@@ -10,7 +10,7 @@ body {
 
 .main {
     background-color: #515151;
-    width: 1000px;
+    width: 1200px;
     margin: auto;
     margin-top: 80px;
     margin-bottom: 80px;
@@ -23,7 +23,7 @@ body {
     height: 230px;
     object-fit: cover;
     border-radius: 10px;
-   object-position: 0px -200px;
+    object-position: 0px -200px;
 }
 
 .nav {
@@ -77,51 +77,91 @@ body {
 .container .article_one,
 .container .article_two,
 .container .landing {
-    background-color: #e6e6e6;
+    background-color: #333;
     padding: 10px;
     margin: 5px;
     border-radius: 10px;
 }
 
-.container .article_one:hover,
-.container .article_two:hover,
-.container .landing:hover {
-    background-color: #dfdddd;
 
+
+.guestbook_link{
+    width:auto;
+    margin:10px auto;
+}
+.visitor_counter{
+     position: relative;
+    margin: 20px 10px 10px 10px;
 }
 
-.article_two #gif {
-    width: auto;
-}
-
-.article_two img {
-    width: 100px;
+.visitor_counter_box {
+    background: #333;
+    position: relative;
+    margin-top: 3em;
+    line-height:0;
+    border: 1px dashed #d0d0d0;
+    padding: 1em 17px 1em 17px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
 }
 
 .intro {
     border: 2px dotted rgb(52, 52, 52);
     border-radius: 10px;
-    padding: 10px;
+    padding: 0px;
 }
 
 .intro h1 {
     margin: 10px 0px;
 }
 
+
+.log {
+    position: relative;
+    margin: 20px 10px 10px 10px;
+}
+
+.aside_box_heading {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    position: absolute;
+    top: -10px;
+    right: 12px;
+    line-height: 1;
+    padding: 0 0.5em;
+    user-select: none;
+    background: #333;
+    color: #dfdddd;
+    z-index: 1;
+}
+
+.log_box {
+    background: #333;
+    position: relative;
+    margin-top: 3em;
+    line-height: 1.5;
+    border: 1px dashed #d0d0d0;
+    padding: 1.2em 17px 1em 17px;
+}
+
+.log ul {
+    scrollbar-width: thin;
+    scrollbar-color: #824cb5 #f1f1f1;
+    max-height: 150px;
+    overflow-y: auto;
+    overflow-x: clip;
+    font-size: 0.85em;
+    color: rgb(255, 255, 255);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
 .footer {
     width: auto;
     background-color: #e6e6e6;
     padding: 20px;
     border-radius: 10px;
-}
-
-.log_box {
-    width: auto;
-    background-color: #2f2a2a;
-    margin: 0px 10px 10px 10px;
-    height: 300px;
-    border: 3px solid gray;
-    border-radius: 10px;
-    overflow-y: scroll;
-    color: white;
 }
